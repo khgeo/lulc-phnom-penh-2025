@@ -23,6 +23,8 @@ Phnom Penh is changing quickly, but the land cover maps available for the city a
 | Cross-validation | 5-fold (seed 99) on the training set |
 | Platform | Google Earth Engine |
 
+![Method framework](images/fig1_framework.png)
+
 ## Accuracy
 
 | Measure | Value |
@@ -45,9 +47,15 @@ Per-class accuracy on the hold-out set:
 | Cropland/Paddy | 94.9 | 97.4 | 96.1 | 39 |
 | Grassland | 97.9 | 93.9 | 95.8 | 47 |
 
+![Per-class accuracy and area by class](images/fig3_classes_area.png)
+
 ## Classifier comparison and global products
 
-![Classifier comparison, global product benchmark and sensor ablation](images/02_comparison_ablation.webp)
+![Classifier comparison, global product benchmark and sensor ablation](images/fig2_accuracy_results.png)
+
+The same results as shown in the app:
+
+![App panels: classifier comparison, global product benchmark and sensor ablation](images/02_comparison_ablation.webp)
 
 All four classifiers were trained and tested under the same conditions.
 
@@ -84,6 +92,8 @@ The full stack is 6.17 points more accurate than optical data alone. Temporal co
 
 ## Area statistics, 2025
 
+See panel (b) of the per-class figure above.
+
 | Class | Area (km²) | Share |
 | --- | --- | --- |
 | Built-up | 243.24 | 35.1% |
@@ -118,7 +128,9 @@ Yam, S. et al. High-resolution six-class land use and land cover map of Phnom Pe
 
 ## Licence
 
-Text, figures and map outputs: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Basemap imagery in the screenshots is from Google and remains subject to Google's terms.
+Text, figures and map outputs are licensed under [CC BY 4.0](LICENSE). Basemap imagery in the app screenshots is from Google and remains subject to Google's terms.
+
+The charts in `images/fig*.png` are built from the study's results by `tools/make_figures.py`.
 
 ## Author
 
